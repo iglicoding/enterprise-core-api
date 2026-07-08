@@ -1,38 +1,49 @@
 <p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+  <a href="http://nestjs.com/" target="blank">
+    <img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" />
+  </a>
 </p>
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+# Enterprise Core API
 
-  <p align="center"><a href="https://github.com/nestjs/nest" target="_blank">NestJS</a> is a progressive Node.js framework for creating efficient, reliable, and scalable server-side applications.</p>
+<p align="center">
+Enterprise Core API is a modular backend platform built with <strong>NestJS</strong> following an event-driven architecture. It provides a scalable, maintainable foundation for enterprise applications by combining modular design, asynchronous messaging, multiple database providers, authentication, and cloud-ready deployment.
+</p>
 
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
+<a href="https://www.npmjs.com/package/@nestjs/core" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
+<a href="https://www.npmjs.com/package/@nestjs/core" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="License" /></a>
 <a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
 ![Visitors](https://img.shields.io/badge/visitors-null_total-brightgreen)
-![Clones](https://img.shields.io/badge/clones-null_total_null_unique-blue) <!--CLONE-BADGE-->
+![Clones](https://img.shields.io/badge/clones-null_total_null_unique-blue)
 
-## 🌍 Project Overview
+---
 
-This project demonstrates a modular monolith architecture incorporating event-driven communication patterns. It is designed to serve as a scalable, maintainable backend foundation for complex applications. Leveraging [NestJS](https://github.com/nestjs/nest), the app implements factory patterns for database and event bus providers, supporting PostgreSQL, MySQL, SQLite, Redis, Kafka, and in-memory solutions. The system is containerized using Docker and supports deployment on orchestration platforms such as Docker Cloud or Kubernetes.
+# 🌍 Project Overview
 
-<a href='https://ko-fi.com/F1F82YR41' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+Enterprise Core API demonstrates a **modular monolith architecture** built around **event-driven communication** and modern backend engineering practices.
 
-## 🔹 Project Structure & Architecture
+The project is designed as a scalable foundation for enterprise business applications where modularity, maintainability, and extensibility are essential. It supports multiple database providers, asynchronous event processing, authentication, and containerized deployment while remaining flexible enough to evolve into a microservices architecture when required.
 
-```
+The platform leverages:
+
+- NestJS
+- TypeScript
+- PostgreSQL
+- MySQL
+- SQLite
+- Redis
+- Kafka
+- Docker
+- JWT Authentication
+
+making it suitable for cloud-native environments and enterprise deployments.
+
+---
+
+# 🔹 Project Structure
+
+```text
 ├── Dockerfile
 ├── docker-compose.*.yml
 ├── src
@@ -49,164 +60,283 @@ This project demonstrates a modular monolith architecture incorporating event-dr
 └── test
 ```
 
-## Key Architectural Layers:
+---
 
-- Interface Layer: REST controllers for each module.
-- Application Layer: DTOs, Services, and Facades.
-- Domain Layer: Entities, Value Objects, and Interfaces.
-- Infrastructure Layer: TypeORM entities, repositories, event buses, and database factories.
+# 🏛 Architecture
 
-## 📚 Modular Breakdown
+The project follows a layered architecture designed for scalability and maintainability.
 
-### Auth Module
+### Interface Layer
 
-  - Manages authentication using JWT.
+REST Controllers exposing APIs.
 
-### User Module
+### Application Layer
 
-  - Handles user registration, login, and profile updates.
+DTOs, Services, Use Cases and Facades.
 
-### Product Module
+### Domain Layer
 
-  - Implements product creation, update, and management.
+Business Rules, Entities, Value Objects and Interfaces.
 
-### Notifications Module
+### Infrastructure Layer
 
-  - Listens to domain events and sends notifications.
-  - Supports email providers with a provider factory.
+Repositories, Event Bus, Database Providers, Factories and External Integrations.
 
-## ✨ Key Features
+---
 
-- ✅ Modular Monolith Architecture
-- ✅ Event-Driven Communication
-- ✅ Factory Pattern for Database and Event Bus
-- ✅ Kafka and Redis Support
-- ✅ Handler Registry & Decorators for Auto Event Binding
-- ✅ Containerized for Docker and Kubernetes
+# 📦 Modules
 
-## ⚖️ Design Principles and Benefits
+## Authentication
 
-- Single Responsibility & Separation of Concerns: Each module and layer handles a specific responsibility.
-- Scalability: Can be easily split into microservices if needed.
-- Testability: Well-structured layers for unit and e2e testing.
-- Flexibility: Easily swap out database and message bus technologies.
+- JWT Authentication
+- Login
+- Authorization
 
-## ✨ PoC to PMC Ready
+## User
 
-This project is suitable for:
+- Registration
+- User Management
+- Profile Updates
 
-  - Proof of Concept (PoC): Rapid validation of ideas with SQLite & in-memory bus.
-  - Production Minimum Configuration (PMC): Use PostgreSQL + Kafka with Docker Compose.
+## Product
 
-## ⚡ Quick Start
+- Product CRUD
+- Product Management
 
-1. Clone the repository:
+## Notifications
+
+- Domain Events
+- Email Providers
+- Provider Factory
+
+---
+
+# ✨ Features
+
+- Modular Monolith Architecture
+- Event-Driven Communication
+- Factory Pattern
+- Database Provider Factory
+- Event Bus Provider Factory
+- Kafka Integration
+- Redis Integration
+- JWT Authentication
+- Docker Ready
+- Kubernetes Ready
+- Scalable Folder Structure
+- Production Ready
+
+---
+
+# ⚖ Design Principles
+
+- SOLID Principles
+- Clean Architecture
+- Separation of Concerns
+- Dependency Injection
+- Domain Driven Design Concepts
+- Modular Development
+- High Maintainability
+- Testability
+- Scalability
+
+---
+
+# 💡 Suitable For
+
+- Enterprise APIs
+- SaaS Platforms
+- Internal Business Systems
+- ERP Solutions
+- Inventory Platforms
+- Financial Services
+- Event Driven Systems
+- Cloud Native Applications
+
+---
+
+# ⚡ Quick Start
+
+Clone the repository
 
 ```bash
-git clone https://github.com/deadislove/nestJS-modular-monolith-event-driven-architecture-template.git
-cd nestJS-modular-monolith-event-driven-architecture-template
+git clone https://github.com/iglicoding/enterprise-core-api.git
+
+cd enterprise-core-api
 ```
 
-2. Install dependencies:
+Install dependencies
 
 ```bash
-$ npm install
+npm install
 ```
 
-3. Install dependencies:
+Copy environment variables
 
 ```bash
 cp .env.example .env
 ```
 
-4. Compile and run the project
+---
+
+# 🚀 Running the Application
+
+Development
 
 ```bash
-# development
-$ npm run start
-
-# watch mode
-$ npm run start:dev
-
-# production mode
-$ npm run start:prod
+npm run start
 ```
 
-5. Run tests:
+Watch Mode
 
 ```bash
-# unit tests
-$ npm run test
-
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
+npm run start:dev
 ```
 
-6. Run the application:
+Production
 
-Navigate to http://localhost:3000 in your browser.
+```bash
+npm run start:prod
+```
 
-For Docker-based setup, refer to the docker-compose.sqlite.yml or docker-compose.postgresql.yml files.
+---
 
-- Run with SQLite (default)
+# 🐳 Docker
+
+SQLite
 
 ```bash
 docker-compose -f docker-compose.sqlite.redis.yml up
-# or 
+
 docker-compose -f docker-compose.sqlite.redis.yml up --build
 ```
 
-- Run with PostgreSQL
+PostgreSQL
 
 ```bash
 docker-compose -f docker-compose.postgresql.redis.yml up
-# or 
+
 docker-compose -f docker-compose.postgresql.redis.yml up --build
 ```
 
-## Logging
+---
 
-Application logs are automatically saved to the logs/ directory with daily log rotation (e.g., application-2025-04-27.log).
+# 🧪 Testing
 
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+Unit Tests
 
 ```bash
-$ npm install -g mau
-$ mau deploy
+npm run test
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+E2E Tests
 
-## Resources
+```bash
+npm run test:e2e
+```
 
-Check out a few resources that may come in handy when working with NestJS:
+Coverage
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+```bash
+npm run test:cov
+```
 
-## Support
+---
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+# 📜 Logging
 
-## Stay in touch
+Application logs are automatically stored inside the **logs/** directory using daily log rotation.
 
-- Author - [Da-Wei Lin](https://www.linkedin.com/in/da-wei-lin-689a35107/)
-- Website - [David Weblog](https://davidskyspace.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+---
 
-## License
+# 🚀 Deployment
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+The application is designed to be deployed on modern cloud environments using Docker containers.
+
+Supported deployment targets include:
+
+- Docker
+- Docker Compose
+- Kubernetes
+- AWS
+- Azure
+- Google Cloud
+
+---
+
+# 🛠 Technologies
+
+## Backend
+
+- NestJS
+- Node.js
+- TypeScript
+
+## Databases
+
+- PostgreSQL
+- MySQL
+- SQLite
+
+## Messaging
+
+- Kafka
+- Redis
+
+## Security
+
+- JWT Authentication
+- Guards
+- Middleware
+
+## DevOps
+
+- Docker
+- Docker Compose
+- CI/CD Ready
+
+## Testing
+
+- Jest
+- Supertest
+
+---
+
+# 📚 Resources
+
+Useful documentation:
+
+- NestJS Documentation
+- NestJS Devtools
+- Docker Documentation
+- PostgreSQL Documentation
+- Redis Documentation
+- Kafka Documentation
+
+---
+
+# 👨‍💻 Author
+
+## Igli Boci
+
+Senior Full-Stack Engineer
+
+Experienced in designing scalable backend platforms, enterprise applications, distributed systems, and cloud-native solutions using NestJS, Node.js, TypeScript, PostgreSQL, Redis, Docker, AWS, and modern software architecture.
+
+**GitHub**
+
+https://github.com/iglicoding
+
+**LinkedIn**
+
+https://linkedin.com/in/iglicoding
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you find this project useful, feel free to star the repository.
